@@ -9,7 +9,6 @@ Several compilations of this content have been made over the years:
 - [Satoshi Nakamoto Institute website](https://satoshi.nakamotoinstitute.org/) (2014)
 - [The Book of Satoshi](https://www.bookofsatoshi.com/) (2014)
 - [Kicking the Hornet's Nest](https://ipfs.io/ipfs/QmUhY2xKDLQSnxoePE1R94NdDTjuNuYgKv2cXUdW9gxGQL) (2019)
-- [Deryk Makgill's archive](https://www.bitcoin.com/satoshi-archive/) (2021)
 - [The Satoshi Times](https://satoshitimes.com/) (2026)
 
 This compilation (WIP) is made from the source files listed below. Here are Satoshi's writings currently available:
